@@ -7,9 +7,10 @@ He escogido este tema porque me parece importante saber utilizar la terminal de 
 - [1. Antes de empezar](#antes-de-empezar)
 - [2. Comandos de Linux](#comandos-de-linux)
 - [3. Pasos para practicar](#pasos-para-practicar)
-- [4. Resultado](#resultado)
-- [5. Problemas frecuentes](#problemas-frecuentes)
-- [6. Referencias](#referencias)
+- [4. Búsqueda de archivos](#búsqueda-de-archivos)
+- [5. Resultado](#resultado)
+- [6. Problemas frecuentes](#problemas-frecuentes)
+- [7. Referencias](#referencias)
 
 ---
 
@@ -64,6 +65,19 @@ touch notas.txt
 echo "Hola Linux" > notas.txt
 cp notas.txt copia.txt
 ```
+
+## Búsqueda de archivos
+
+Si no sabemos dónde hemos guardado un archivo, podemos utilizar el comando `find`. También podemos utilizar `grep` para buscar palabras dentro de un archivo.
+
+Desde la carpeta `practica` podemos probar estos dos comandos:
+
+```bash
+find . -name "notas.txt"
+grep "Hola" notas.txt
+```
+
+El primer comando busca el archivo `notas.txt` en la carpeta actual y sus subcarpetas. El segundo muestra las líneas de `notas.txt` que contienen la palabra «Hola».
 
 ## Resultado
 
