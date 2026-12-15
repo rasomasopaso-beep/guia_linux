@@ -105,7 +105,14 @@ Deberían aparecer la ruta de la carpeta `practica`, los dos archivos y el mensa
 
 - **No such file or directory:** comprueba el nombre del archivo o la carpeta y la ruta con `pwd`.
 - **Permission denied:** comprueba que estás trabajando en una carpeta donde tienes permisos.
-- **File exists:** si la carpeta de práctica ya existe, elige otro nombre.
+- **File exists:** si la carpeta de práctica ya existe, elige otro nombre y úsalo también al ejecutar `cd`.
+- **Command not found:** revisa que has escrito bien el comando y que está instalado.
+
+### Consejos para evitar errores
+
+- Linux distingue entre mayúsculas y minúsculas, por lo que `Notas.txt` y `notas.txt` son nombres diferentes.
+- Si el nombre de un archivo contiene espacios, escríbelo entre comillas, por ejemplo `cat "mis notas.txt"`.
+- Antes de borrar un archivo, revisa la carpeta actual con `pwd` y comprueba su nombre con `ls`. Es mejor utilizar `rm -i` para que pida confirmación.
 
 ## Referencias
 
