@@ -39,6 +39,12 @@ Estos son algunos de los comandos básicos que podemos utilizar desde la termina
 | `mv` | Mueve o renombra archivos. | `mv copia.txt prueba.txt` |
 | `rm` | Elimina archivos. | `rm -i prueba.txt` |
 | `cat` | Muestra el contenido de un archivo. | `cat notas.txt` |
+| `ls -a` | Muestra también los archivos ocultos. | `ls -a` |
+| `head` | Muestra las primeras líneas de un archivo. | `head -n 5 notas.txt` |
+| `wc` | Cuenta líneas, palabras o bytes. | `wc -l notas.txt` |
+| `man` | Abre el manual de un comando. | `man ls` |
+
+Si queremos saber qué opciones tiene un comando, podemos consultar su manual. Por ejemplo, con `man ls` podemos ver las distintas formas de listar archivos. Para salir del manual pulsamos la tecla **q**.
 
 > **Importante:** hay que tener cuidado con el comando `rm`, ya que los archivos eliminados normalmente no van a la papelera.
 
