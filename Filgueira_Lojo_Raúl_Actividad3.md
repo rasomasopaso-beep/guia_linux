@@ -117,3 +117,10 @@ Deberían aparecer la ruta de la carpeta `practica`, los dos archivos y el mensa
 ## Referencias
 
 Para aprender más comandos, se puede consultar la [guía oficial de Ubuntu sobre la terminal](https://ubuntu.com/desktop/docs/en/latest/tutorial/the-linux-command-line-for-beginners/).
+
+## Información del proyecto
+
+Esta documentación se ha elaborado utilizando Markdown.
+
+El control de versiones se realiza mediante Git
+y el repositorio remoto se encuentra alojado en GitHub.
